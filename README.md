@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/abdullah-bin-arshad/">LinkedIn</a>
 </p>
 
-Full Stack AI Software Engineer.
+Full Stack AI Software Engineer at Aim2Balance.ai
 
 🌍 Location: Islamabad, Pakistan 🇵🇰  
 🎓 Education: Graduate of Air University  
